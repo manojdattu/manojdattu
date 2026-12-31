@@ -44,3 +44,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="40" height="40"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" alt="Selenium" title="Selenium" width="40" height="40"/>&nbsp;
 </p>
+
+<h3>I love chess</h3>
+
+<p>
+  <img src="chess.gif" alt="Animated chess game ending in checkmate" width="400"/>
+</p>
