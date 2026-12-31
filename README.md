@@ -1,7 +1,7 @@
 <h1 align="center">Hi! I'm Manoj Meenakshi Dattatreya</h1>
 <h3 align="center">Machine Learning Engineer · ML Infrastructure &amp; Validation</h3>
 
-- 💬 Ask me about **offline batch inference, Apache Ray, model validation and test automation**
+- 💬 Ask me about **Model inferenciong, Big Data, model validation and test automation**
 - 📍 San Francisco Bay Area
 
 <h3>Languages and Tools</h3>
